@@ -1,2 +1,17 @@
-# TriangularSum
-The Triangular Sum of a 0-indexed integer array (nums) is the value of the single element remaining after a repeated process of reduction. This process resembles the construction of Pascal's Triangle.
+public class Solution {
+    public int TriangularSum(int[] nums) {
+        
+      
+        int n=nums.Length;
+        while(n>1)
+    {
+       for(int i=0;i<n-1;i++)
+       {
+        nums[i]=(nums[i]+nums[i+1])%10;
+       } 
+       n--;
+    }
+    return nums[0];
+    }
+    
+}
